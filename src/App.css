@@ -1,0 +1,24 @@
+/* App.css — small Bootstrap overrides for responsiveness and polish */
+
+/* Page background similar to your screenshot */
+body { background: #fff; }
+
+/* Sticky header effect */
+.sticky-header { position: sticky; top: 0; z-index: 1030; }
+
+/* Softer elevation */
+.card-elev { box-shadow: 0 6px 20px rgba(0,0,0,.06); border-radius: 12px; }
+
+/* Responsive textarea height */
+.textarea-resp { min-height: clamp(12rem, 30vh, 22rem); }
+
+/* Log panel scrolls only on larger screens to keep mobile tall */
+.log-body { padding: 1rem; }
+@media (min-width: 992px) { /* lg and up */
+  .log-body { max-height: 22rem; overflow: auto; }
+}
+
+/* Tighten list spacing on small screens */
+@media (max-width: 576px) {
+  .display-6 { font-size: 1.6rem; }
+}
